@@ -1,0 +1,10 @@
+Add custom background texture and pastel color theme to website
+
+Integrate `--background-image-texture-woven` CSS variable into `client/src/index.css` and remove redundant `bg-texture-woven` class definition.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: ab968841-50bf-4f2e-b7dd-4c1ef8172783
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: 0fa1f73a-61e0-4dce-9111-720ab1f7d8f4
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/f8897cfb-75de-409b-b98f-5b14811845f0/ab968841-50bf-4f2e-b7dd-4c1ef8172783/Dms6rAo
+Replit-Helium-Checkpoint-Created: true
